@@ -28,6 +28,12 @@
                 "host": "#ffa500"
             }
         },
+        {
+            "type": "command",
+            "key": " 󰈻",
+            "text": "cat ${HOME}/.config/weenzite/pronouns",
+            "shell": "/bin/bash"
+        },
         "break",
         {
             "type": "command",
