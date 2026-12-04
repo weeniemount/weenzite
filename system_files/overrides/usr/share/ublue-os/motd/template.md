@@ -1,6 +1,4 @@
 # welcome to weenzite
-󰟀 `%GREENBOOT%`
-
 |  Command | Description |
 | ------- | ----------- |
 | `ujust --choose`  | list ujust commands |
